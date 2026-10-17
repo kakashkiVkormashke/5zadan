@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">2048</string>
+    <string name="new_game">Новая игра</string>
+    <string name="undo">Отменить</string>
+    <string name="sound">Звук</string>
+    <string name="board_description">Игровое поле 2048. Смахивайте вверх, вниз, влево или вправо.</string>
+    <string name="help">Соединяйте одинаковые плитки, чтобы получить 2048</string>
+    <string name="score_format">СЧЁТ\n%1$d</string>
+    <string name="best_format">РЕКОРД\n%1$d</string>
+    <string-array name="sizes"><item>3 × 3</item><item>4 × 4</item><item>5 × 5</item></string-array>
+    <string name="choose_size">Размер поля</string>
+</resources>

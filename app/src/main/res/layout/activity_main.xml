@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#FAF8EF" android:padding="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/app_name" android:textColor="#776E65" android:textSize="42sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/score" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="10dp" android:gravity="center" android:textColor="#776E65" android:textSize="16sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/best" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="10dp" android:gravity="center" android:textColor="#776E65" android:textSize="16sp" android:textStyle="bold"/>
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/help" android:textColor="#776E65" android:textSize="15sp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <Spinner android:id="@+id/size" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:entries="@array/sizes" android:prompt="@string/choose_size" android:contentDescription="@string/choose_size"/>
+        <Switch android:id="@+id/sound" android:layout_width="wrap_content" android:layout_height="48dp" android:text="@string/sound" android:textColor="#776E65"/>
+    </LinearLayout>
+    <com.example.game2048.GameView android:id="@+id/gameView" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:contentDescription="@string/board_description"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center">
+        <Button android:id="@+id/btnUndo" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/undo"/>
+        <Button android:id="@+id/btnNewGame" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/new_game"/>
+    </LinearLayout>
+</LinearLayout>
